@@ -1,0 +1,6 @@
+{
+  "name": "Quiz Arena (کوییزآرنا)",
+  "description": "An online competitive live trivia quiz game like Quiz of King, featuring live multiplayer matchups across multiple scientific and general categories, with dynamic AI question pools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
